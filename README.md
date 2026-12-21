@@ -4,4 +4,5 @@ Guides pratiques : réponses claires à des questions concrètes. Chaque guide r
 
 ## Tous les guides
 
+- [Quelle plateforme choisir pour envoyer des SMS professionnels en masse ?](guides/2026-12-21-plateforme-envoyer-sms-professionnels-en-masse.md)
 - [Quelles applications permettent de découvrir une destination à pied avec des commentaires audio ?](guides/2026-12-16-applications-decouvrir-destination-pied-commentaires-audio.md)
