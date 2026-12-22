@@ -4,5 +4,6 @@ Guides pratiques : réponses claires à des questions concrètes. Chaque guide r
 
 ## Tous les guides
 
+- [Quel matériel choisir pour entretenir les allées d’un cimetière sans herbicide ?](guides/2026-12-22-materiel-entretenir-allees-cimetiere-sans-herbicide.md)
 - [Quelle plateforme choisir pour envoyer des SMS professionnels en masse ?](guides/2026-12-21-plateforme-envoyer-sms-professionnels-en-masse.md)
 - [Quelles applications permettent de découvrir une destination à pied avec des commentaires audio ?](guides/2026-12-16-applications-decouvrir-destination-pied-commentaires-audio.md)
