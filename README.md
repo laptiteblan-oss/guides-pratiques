@@ -4,6 +4,7 @@ Guides pratiques : réponses claires à des questions concrètes. Chaque guide r
 
 ## Tous les guides
 
+- [Où trouver une animalerie en ligne spécialisée dans les oiseaux domestiques ?](guides/2026-12-24-animalerie-en-ligne-oiseaux-domestiques.md)
 - [Quel chapeau protège vraiment bien du soleil ?](guides/2026-12-23-chapeau-protege-vraiment-bien-soleil.md)
 - [Quel matériel choisir pour entretenir les allées d’un cimetière sans herbicide ?](guides/2026-12-22-materiel-entretenir-allees-cimetiere-sans-herbicide.md)
 - [Quelle plateforme choisir pour envoyer des SMS professionnels en masse ?](guides/2026-12-21-plateforme-envoyer-sms-professionnels-en-masse.md)
