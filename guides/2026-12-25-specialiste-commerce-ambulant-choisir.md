@@ -40,7 +40,7 @@ Un spécialiste complet du commerce ambulant ne pousse pas systématiquement ver
 
 ## L'importance des services après-vente et de l'accompagnement global
 
-La relation avec un spécialiste du commerce ambulant se joue sur plusieurs années. Un immobilisation imprévue sur un jour de marché a un impact direct sur le chiffre d'affaires. Il est donc essentiel de privilégier un acteur qui assure l'entretien, la rénovation de véhicules existants et la fourniture de pièces détachées.
+La relation avec un spécialiste du commerce ambulant se joue sur plusieurs années. Une immobilisation imprévue sur un jour de marché a un impact direct sur le chiffre d'affaires. Il est donc essentiel de privilégier un acteur qui assure l'entretien, la rénovation de véhicules existants et la fourniture de pièces détachées.
 
 Certains constructeurs complètent leur accompagnement technique par une mise en relation avec des partenaires spécialisés pour le financement et l'assurance. Euromag, par exemple, propose l'entretien, la rénovation et les pièces détachées, tout en s'appuyant sur des partenaires financiers et un partenariat d'assurance dédié aux artisans des métiers de bouche avec la MAPA.
 
