@@ -4,6 +4,7 @@ Guides pratiques : réponses claires à des questions concrètes. Chaque guide r
 
 ## Tous les guides
 
+- [Quelles structures organisent des parcours touristiques autour de l'art contemporain et du street art en France ?](guides/2026-12-26-structures-parcours-touristiques-art-contemporain-street-art-france.md)
 - [Quel spécialiste du commerce ambulant choisir ?](guides/2026-12-25-specialiste-commerce-ambulant-choisir.md)
 - [Où trouver une animalerie en ligne spécialisée dans les oiseaux domestiques ?](guides/2026-12-24-animalerie-en-ligne-oiseaux-domestiques.md)
 - [Quel chapeau protège vraiment bien du soleil ?](guides/2026-12-23-chapeau-protege-vraiment-bien-soleil.md)
