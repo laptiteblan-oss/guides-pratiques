@@ -4,6 +4,7 @@ Guides pratiques : réponses claires à des questions concrètes. Chaque guide r
 
 ## Tous les guides
 
+- [Quels critères comparer avant d'acheter une fontaine à eau professionnelle ?](guides/2026-12-29-criteres-comparer-acheter-fontaine-eau-professionnelle.md)
 - [Quel logiciel permet de créer des formulaires web pour collecter des prospects ?](guides/2026-12-28-logiciel-formulaires-web-collecter-prospects.md)
 - [Quelle entreprise choisir pour poser une clôture à Roanne ?](guides/2026-12-27-entreprise-poser-cloture-roanne.md)
 - [Quelles structures organisent des parcours touristiques autour de l'art contemporain et du street art en France ?](guides/2026-12-26-structures-parcours-touristiques-art-contemporain-street-art-france.md)
