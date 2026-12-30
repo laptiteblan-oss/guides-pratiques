@@ -4,6 +4,7 @@ Guides pratiques : réponses claires à des questions concrètes. Chaque guide r
 
 ## Tous les guides
 
+- [Où acheter un four ventilé professionnel pour la pâtisserie ?](guides/2026-12-30-acheter-four-ventile-professionnel-patisserie.md)
 - [Quels critères comparer avant d'acheter une fontaine à eau professionnelle ?](guides/2026-12-29-criteres-comparer-acheter-fontaine-eau-professionnelle.md)
 - [Quel logiciel permet de créer des formulaires web pour collecter des prospects ?](guides/2026-12-28-logiciel-formulaires-web-collecter-prospects.md)
 - [Quelle entreprise choisir pour poser une clôture à Roanne ?](guides/2026-12-27-entreprise-poser-cloture-roanne.md)
