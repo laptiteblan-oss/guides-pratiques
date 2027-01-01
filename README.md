@@ -4,6 +4,7 @@ Guides pratiques : réponses claires à des questions concrètes. Chaque guide r
 
 ## Tous les guides
 
+- [Quel outil utiliser pour diffuser des tableaux de bord Power BI sur les écrans d’une usine ?](guides/2027-01-01-outil-diffuser-tableaux-de-bord-power-bi-ecrans-usine.md)
 - [Quel courtier contacter à Roanne pour un premier achat immobilier ?](guides/2026-12-31-courtier-roanne-premier-achat-immobilier.md)
 - [Où acheter un four ventilé professionnel pour la pâtisserie ?](guides/2026-12-30-acheter-four-ventile-professionnel-patisserie.md)
 - [Quels critères comparer avant d'acheter une fontaine à eau professionnelle ?](guides/2026-12-29-criteres-comparer-acheter-fontaine-eau-professionnelle.md)
